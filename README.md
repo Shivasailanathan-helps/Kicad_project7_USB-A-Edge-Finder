@@ -45,6 +45,8 @@ Standard 1.6mm PCBs are slightly thinner than a commercial USB-A plug tongue, wh
 
 <img width="1600" height="821" alt="WhatsApp Image 2026-11-13 at 14 20 38" src="https://github.com/user-attachments/assets/3048b70e-8d77-44e1-b4e6-fda873c1fa1f" />
 
+<img width="1336" height="744" alt="WhatsApp Image 2026-11-13 at 14 31 54" src="https://github.com/user-attachments/assets/06b17067-16b4-4ba5-b088-40dc85e172d4" />
+
 <img width="1600" height="805" alt="WhatsApp Image 2026-11-13 at 14 33 56" src="https://github.com/user-attachments/assets/b42fbb26-082e-4c23-b1cf-af966d02d925" />
 
 
